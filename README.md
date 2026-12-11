@@ -1,6 +1,25 @@
 # Reyza's Farm — Sistem Manajemen Peternakan & Pakan Ternak (Laravel 9 OOP)
 
-**Reyza's Farm** adalah aplikasi web manajemen peternakan berbasis **Laravel 9** yang dibangun untuk memenuhi tugas mata kuliah **Pemrograman Berorientasi Objek (PBO)**. Aplikasi ini mengelola data kandang, populasi kelompok ternak, inventaris dan jadwal konsumsi pakan, riwayat vaksinasi, catatan penimbangan bobot, hingga pencatatan hasil panen dengan menerapkan struktur domain berorientasi objek.
+**Reyza's Farm** adalah aplikasi web manajemen peternakan berbasis **Laravel 9** yang dibangun untuk memenuhi Tugas Besar Praktikum **Pemrograman Berorientasi Objek (PBO)**. Aplikasi ini mengelola data kandang, populasi kelompok ternak, inventaris dan jadwal konsumsi pakan, riwayat vaksinasi, catatan penimbangan bobot, hingga pencatatan hasil panen dengan menerapkan struktur domain berorientasi objek serta riwayat pengembangan bertahap di GitHub.
+
+---
+
+## Identitas Mahasiswa
+
+* **Nama:** Reyza Hanafi
+* **NPM:** 2025606601053
+* **Kelas:** FILKOM B 2025
+* **Repository GitHub:** `pbo-laravel-09-peternakan`
+
+---
+
+## Teknologi yang Digunakan
+
+* **Bahasa Pemrograman:** PHP 8.x
+* **Framework:** Laravel 9.x
+* **Database:** MySQL (XAMPP) / SQLite (Pengembangan & Pengujian Lokal)
+* **Testing:** PHPUnit (`php artisan test`)
+* **Version Control & Dokumentasi:** Git, GitHub, OBS Studio
 
 ---
 
