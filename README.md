@@ -3,6 +3,8 @@
 **Reyza's Farm** adalah aplikasi web manajemen peternakan berbasis **Laravel 9** yang dibangun untuk memenuhi Tugas Besar Praktikum **Pemrograman Berorientasi Objek (PBO)**. Aplikasi ini mengelola data kandang, populasi kelompok ternak, inventaris dan jadwal konsumsi pakan, riwayat vaksinasi, catatan penimbangan bobot, hingga pencatatan hasil panen dengan menerapkan struktur domain berorientasi objek serta riwayat pengembangan bertahap di GitHub.
 
 ---
+LINK YOUTUBE PROJEK :https://youtu.be/xtaKeGQf0Zo
+LINK GITHUB PROJEK :https://github.com/2025606601053-ai/pbo-laravel-09-peternakan
 
 ## Identitas Mahasiswa
 
