@@ -15,7 +15,7 @@
 
 ## Teknologi yang Digunakan
 
-* **Bahasa Pemrograman:** PHP 8.x
+* **Bahasa Pemrograman:** PHP 8.2x
 * **Framework:** Laravel 9.x
 * **Database:** MySQL (XAMPP) / SQLite (Pengembangan & Pengujian Lokal)
 * **Testing:** PHPUnit (`php artisan test`)
